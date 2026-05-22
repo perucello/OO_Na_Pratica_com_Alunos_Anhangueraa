@@ -1,0 +1,17 @@
+package oo_na_pratica;
+
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+
+/**
+ *
+ * @author HOME
+ */
+public interface Acao_da_Pessoa {
+    
+    public void andar();
+
+}
